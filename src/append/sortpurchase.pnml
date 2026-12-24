@@ -28,6 +28,7 @@ sort(FEAT_TRAINS, [
     // SR Steam Locomotives
     item_SR_N15,
     item_SR_W,
+    item_SR_MerchantNavy,
     // LMS Pre-Grouping Steam Locomotives
     item_FR_115,
     item_MR_483,

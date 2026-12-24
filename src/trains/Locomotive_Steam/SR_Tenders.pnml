@@ -1,0 +1,35 @@
+// basic sprite
+spriteset(spriteset_SR_MerchantNavy_5000gal_BR_Experimental_Blue, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_BR_Experimental_Blue_32bpp.png", "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_BR_Experimental_Blue_mask.png")
+    { template_58trains_4x(0,0) }
+
+// basic sprite
+spriteset(spriteset_SR_MerchantNavy_5000gal_BR_ExpressBlue, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_BR_ExpressBlue_32bpp.png", "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_BR_ExpressBlue_mask.png")
+    { template_58trains_4x(0,0) }
+
+// basic sprite
+spriteset(spriteset_SR_MerchantNavy_5000gal_BR_Green_Early, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_BR_Green_Early_32bpp.png", "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_BR_Green_Early_mask.png")
+    { template_58trains_4x(0,0) }
+// basic sprite
+spriteset(spriteset_SR_MerchantNavy_5000gal_BR_Green_Late, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_BR_Green_Late_32bpp.png", "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_BR_Green_Late_mask.png")
+    { template_58trains_4x(0,0) }
+
+// basic sprite
+spriteset(spriteset_SR_MerchantNavy_5000gal_BR_Malachite_Green, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_BR_Malachite_Green_32bpp.png", "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_BR_Malachite_Green_mask.png")
+    { template_58trains_4x(0,0) }
+
+// basic sprite
+spriteset(spriteset_SR_MerchantNavy_5000gal_SR_Malachite_Green, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_SR_Malachite_Green_32bpp.png", "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_SR_Malachite_Green_mask.png")
+    { template_58trains_4x(0,0) }
+
+// basic sprite
+spriteset(spriteset_SR_MerchantNavy_5000gal_SR_Malachite_Green_Plated, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_SR_Malachite_Green_Plated_32bpp.png", "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_SR_Malachite_Green_Plated_mask.png")
+    { template_58trains_4x(0,0) }
+
+// basic sprite
+spriteset(spriteset_SR_MerchantNavy_5000gal_SR_Wartime_Black, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_SR_Wartime_Black_32bpp.png", "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_SR_Wartime_Black_mask.png")
+    { template_58trains_4x(0,0) }
+
+// basic sprite
+spriteset(spriteset_SR_MerchantNavy_5000gal_SR_Wartime_Black_Plated, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_SR_Wartime_Black_Plated_32bpp.png", "gfx/Tender/SR_MerchantNavy_5000gal/SR_MerchantNavy_5000gal_SR_Wartime_Black_Plated_mask.png")
+    { template_58trains_4x(0,0) }
+

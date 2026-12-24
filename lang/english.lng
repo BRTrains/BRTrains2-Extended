@@ -412,6 +412,8 @@ str_SR_W_liveries                   :SR Black, BR Black
 STR_NAME_SRZClass			        :SR Maunsell Z Class 0-8-0T
 str_SRZClass_liveries			    :SR Black, BR Black
 
+STR_NAME_SR_MerchantNavy            :SR Merchant Navy Class
+
 # LMS Pre-Grouping Steam Locomotives
 STR_NAME_CaledonianSingle			:CR Single 4-2-2 "No. 123"
 str_CaledonianSingle_liveries		:CR Blue
@@ -1620,6 +1622,7 @@ str_BR_CivilDutch               :Civil Engineers "Dutch"
 str_BR_DesertSand               :Desert Sands
 str_BR_Departmental             :Departmental Grey
 str_BR_ElectricBlue             :Electric Blue
+str_BR_ExperimentalBlue         :Experimental Blue
 str_BR_ExpressBlue              :Express Passenger Blue
 str_BR_GoldenOchre              :Golden Ochre
 str_BR_GreyBlue                 :Grey and Blue
